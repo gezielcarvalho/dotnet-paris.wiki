@@ -7,7 +7,7 @@ Un projet **.NET** avec une convention où le code reste en anglais (ce qui est 
 2. **Conformité aux bonnes pratiques** : Le code en anglais facilite la contribution externe et l’utilisation des conventions internationales.
 3. **Culture et identité** : Cela met en avant la langue française dans un contexte technologique tout en restant pragmatique.
 
-### Comment parler?
+### :loudspeaker: Comment parler?
 
 La prononciation de **".NET"** varie légèrement entre la France et le Québec :  
 

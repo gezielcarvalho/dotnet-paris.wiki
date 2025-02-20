@@ -16,3 +16,6 @@ La prononciation de **".NET"** varie légèrement entre la France et le Québec 
 🇨🇦 **Au Québec** : On entend aussi **"dot net"**, mais **"point net"** est un peu plus fréquent qu’en France, car les Québécois ont tendance à franciser davantage les termes techniques.  
 
 📌 **Conclusion** : Dans les deux cas, **"dot net"** reste la prononciation la plus courante, surtout chez les développeurs.
+
+### Ref.
+1. https://www.aliancafrancesa.com.br/cursos/matriculas-abertas/frances-para-adultos/

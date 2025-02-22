@@ -19,3 +19,4 @@ La prononciation de **".NET"** varie légèrement entre la France et le Québec 
 
 ## 📑 Ref.
 1. https://www.aliancafrancesa.com.br/cursos/matriculas-abertas/frances-para-adultos/
+2. https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md

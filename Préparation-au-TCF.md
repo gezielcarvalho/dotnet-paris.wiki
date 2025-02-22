@@ -106,3 +106,43 @@ Ta réponse corrigée :
 1️⃣ Grammaire : attention aux temps verbaux (*aurai* au lieu de *avais*).  
 2️⃣ Orthographe : plusieurs petites fautes à corriger.  
 3️⃣ Expression écrite : quelques maladresses et phrases à rendre plus naturelles.  
+
+## Evaluation
+Tes réponses se situent entre **B1 et début B2**. Voici une analyse détaillée selon les critères du CECRL (Cadre Européen Commun de Référence pour les Langues) :
+
+### **📌 Compréhension écrite : Niveau B2**
+✅ Tu as bien compris l'idée principale du texte.  
+✅ Tu as su répondre avec des arguments cohérents.  
+⚠️ Il y a quelques maladresses grammaticales qui pourraient affecter ta clarté dans un examen.  
+
+**👉 Conseil :** Lis plus de textes académiques et entraîne-toi à résumer avec des phrases bien structurées.
+
+---
+
+### **📌 Grammaire et vocabulaire : Entre B1 et B2**
+✅ Tu connais les bases de la grammaire, mais certaines erreurs montrent que tu n’as pas encore complètement assimilé certaines structures avancées.  
+❌ Erreur sur l’hypothèse avec *si* (*Si j’avais plus de temps* au lieu de *Si j’aurai plus de temps*).  
+❌ Quelques erreurs d’accord et de conjugaison (*son* au lieu de *sont*, *comuniquer efectivement* au lieu de *communiquer efficacement*).  
+
+**👉 Conseil :** Révise les phrases hypothétiques et entraîne-toi avec des exercices de conjugaison (imparfait vs conditionnel).  
+
+---
+
+### **📌 Expression écrite : B1+**
+✅ Tes idées sont bien organisées et tu as structuré ton texte avec une introduction et des arguments.  
+⚠️ Beaucoup de petites fautes d’orthographe et de syntaxe rendent le texte moins fluide.  
+⚠️ Certains mots sont mal orthographiés (*selecioner* → *sélectionner*, *competance* → *compétence*, *professionel* → *professionnel*).  
+
+**👉 Conseil :** Relis toujours tes textes avant de les soumettre. Un correcteur orthographique (comme **Antidote** ou **BonPatron**) peut t’aider.  
+
+---
+
+### **📌 Niveau global estimé :**
+- **B1+ pour la grammaire et l’expression écrite.**
+- **Début B2 pour la compréhension écrite.**
+
+💡 **Pour atteindre B2 dans 8 mois, il faut :**  
+✔️ Lire et écrire régulièrement en français.  
+✔️ Corriger les erreurs fréquentes (orthographe, conjugaison).  
+✔️ Travailler la précision grammaticale (accords, phrases conditionnelles).  
+✔️ S’entraîner avec des exercices types du TCF.

@@ -15,7 +15,7 @@ D) La fin de certains métiers
 2️⃣ Pourquoi est-il important d’acquérir des compétences numériques aujourd’hui ? 
  
 ---
-### **📌 Partie 2 : Grammaire et vocabulaire**  
+## **📌 Partie 2 : Grammaire et vocabulaire**  
 Complète les phrases avec la bonne option :  
 
 3️⃣ Si j’(____) plus de temps, j’apprendrais une nouvelle langue.  
@@ -34,7 +34,7 @@ D) lequel
 **Il s’intéresse beaucoup ___ la culture française.**  
 
 ---
-### **📌 Partie 3 : Expression écrite**
+## **📌 Partie 3 : Expression écrite**
 
 Écris un petit texte (4-5 phrases) en répondant à la question suivante :  
 👉 **Quelles sont les compétences les plus importantes pour réussir dans ton domaine professionnel ?**  
@@ -43,8 +43,8 @@ Dès que tu auras répondu, je te donnerai un retour détaillé avec des conseil
 Très bon travail ! Voici une correction détaillée avec des explications et des conseils pour améliorer ton français. 😊
 
 ---
-## Test 1 - Corrigées
-### **📌 Partie 1 : Compréhension écrite**
+# Test 1 - Corrigées
+## **📌 Partie 1 : Compréhension écrite**
 ✅ **1. Réponse correcte : A. L’importance de la formation continue.**  
 👍 Bien joué !
 
@@ -62,7 +62,7 @@ Très bon travail ! Voici une correction détaillée avec des explications et de
 
 ---
 
-### **📌 Partie 2 : Grammaire et vocabulaire**  
+## **📌 Partie 2 : Grammaire et vocabulaire**  
 ❌ **3. Mauvaise réponse.**  
 Ta réponse : *C. aurai*  
 ✅ **Bonne réponse : B. avais**  
@@ -80,7 +80,7 @@ Ta réponse : *C. aurai*
 
 ---
 
-### **📌 Partie 3 : Expression écrite**  
+## **📌 Partie 3 : Expression écrite**  
 Ta réponse corrigée :  
 *"Je crois que dans mon domaine professionnel, il y a beaucoup de compétences très importantes. Pour en sélectionner trois, à mon avis, la pensée logique, la compétence communicative et la résilience sont les plus importantes. Pour être développeur logiciel, il faut penser avec logique, communiquer efficacement avec les autres membres de l’équipe et persévérer pour résoudre différents défis."*  
 
@@ -100,7 +100,7 @@ Ta réponse corrigée :
 
 ---
 
-### **📊 Évaluation générale :**
+## **📊 Évaluation générale :**
 ✅ **Points forts :**  
 - Bonne compréhension du texte.  
 - Vocabulaire assez varié.  
@@ -111,10 +111,10 @@ Ta réponse corrigée :
 2️⃣ Orthographe : plusieurs petites fautes à corriger.  
 3️⃣ Expression écrite : quelques maladresses et phrases à rendre plus naturelles.  
 
-## Evaluation
+# Evaluation
 Tes réponses se situent entre **B1 et début B2**. Voici une analyse détaillée selon les critères du CECRL (Cadre Européen Commun de Référence pour les Langues) :
 
-### **📌 Compréhension écrite : Niveau B2**
+## **📌 Compréhension écrite : Niveau B2**
 ✅ Tu as bien compris l'idée principale du texte.  
 ✅ Tu as su répondre avec des arguments cohérents.  
 ⚠️ Il y a quelques maladresses grammaticales qui pourraient affecter ta clarté dans un examen.  
@@ -123,7 +123,7 @@ Tes réponses se situent entre **B1 et début B2**. Voici une analyse détaillé
 
 ---
 
-### **📌 Grammaire et vocabulaire : Entre B1 et B2**
+## **📌 Grammaire et vocabulaire : Entre B1 et B2**
 ✅ Tu connais les bases de la grammaire, mais certaines erreurs montrent que tu n’as pas encore complètement assimilé certaines structures avancées.  
 ❌ Erreur sur l’hypothèse avec *si* (*Si j’avais plus de temps* au lieu de *Si j’aurai plus de temps*).  
 ❌ Quelques erreurs d’accord et de conjugaison (*son* au lieu de *sont*, *comuniquer efectivement* au lieu de *communiquer efficacement*).  
@@ -132,7 +132,7 @@ Tes réponses se situent entre **B1 et début B2**. Voici une analyse détaillé
 
 ---
 
-### **📌 Expression écrite : B1+**
+## **📌 Expression écrite : B1+**
 ✅ Tes idées sont bien organisées et tu as structuré ton texte avec une introduction et des arguments.  
 ⚠️ Beaucoup de petites fautes d’orthographe et de syntaxe rendent le texte moins fluide.  
 ⚠️ Certains mots sont mal orthographiés (*selecioner* → *sélectionner*, *competance* → *compétence*, *professionel* → *professionnel*).  
@@ -141,7 +141,7 @@ Tes réponses se situent entre **B1 et début B2**. Voici une analyse détaillé
 
 ---
 
-### **📌 Niveau global estimé :**
+## **📌 Niveau global estimé :**
 - **B1+ pour la grammaire et l’expression écrite.**
 - **Début B2 pour la compréhension écrite.**
 

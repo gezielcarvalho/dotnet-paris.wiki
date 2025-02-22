@@ -17,5 +17,5 @@ La prononciation de **".NET"** varie légèrement entre la France et le Québec 
 
 📌 **Conclusion** : Dans les deux cas, **"dot net"** reste la prononciation la plus courante, surtout chez les développeurs.
 
-## Ref.
+## 📑 Ref.
 1. https://www.aliancafrancesa.com.br/cursos/matriculas-abertas/frances-para-adultos/

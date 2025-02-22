@@ -10,7 +10,7 @@ Lis ce texte et réponds aux questions :
 A) L’importance de la formation continue  
 B) La difficulté d’apprendre les nouvelles technologies  
 C) Le manque de compétences des employés  
-D) La fin de certains métiers  
+D) La fin de certains métiers
 
 2️⃣ Pourquoi est-il important d’acquérir des compétences numériques aujourd’hui ?  
 ---

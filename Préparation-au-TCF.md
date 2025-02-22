@@ -12,7 +12,8 @@ B) La difficulté d’apprendre les nouvelles technologies
 C) Le manque de compétences des employés  
 D) La fin de certains métiers
 
-2️⃣ Pourquoi est-il important d’acquérir des compétences numériques aujourd’hui ?  
+2️⃣ Pourquoi est-il important d’acquérir des compétences numériques aujourd’hui ? 
+ 
 ---
 ### **📌 Partie 2 : Grammaire et vocabulaire**  
 Complète les phrases avec la bonne option :  

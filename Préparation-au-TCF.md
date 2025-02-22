@@ -32,10 +32,11 @@ D) lequel
 5️⃣ Complète avec la bonne préposition :  
 **Il s’intéresse beaucoup ___ la culture française.**  
 ---
-### **📌 Partie 3 : Expression écrite**  
+### **📌 Partie 3 : Expression écrite**
+
 Écris un petit texte (4-5 phrases) en répondant à la question suivante :  
 👉 **Quelles sont les compétences les plus importantes pour réussir dans ton domaine professionnel ?**  
----
+
 Dès que tu auras répondu, je te donnerai un retour détaillé avec des conseils pour progresser ! 😊
 Très bon travail ! Voici une correction détaillée avec des explications et des conseils pour améliorer ton français. 😊
 ---

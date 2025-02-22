@@ -1,12 +1,10 @@
+## Test 1 - Questions
 ### **Instructions :**  
 Réponds directement ici en écrivant tes réponses. Je corrigerai et te donnerai un retour détaillé.  
-
 ---
-
 ### **📌 Partie 1 : Compréhension écrite**  
 Lis ce texte et réponds aux questions :  
-
-> *Dans un monde où la technologie évolue rapidement, il est essentiel d’adapter nos compétences aux nouvelles exigences du marché du travail. Selon une récente étude, les entreprises recherchent de plus en plus des employés capables de s’adapter aux changements et d’apprendre de nouvelles compétences. Le développement des compétences numériques est particulièrement important, car de nombreux métiers nécessitent aujourd’hui une maîtrise des outils informatiques et des nouvelles technologies. Ainsi, se former tout au long de sa carrière est devenu une nécessité pour rester compétitif sur le marché du travail.*  
+*Dans un monde où la technologie évolue rapidement, il est essentiel d’adapter nos compétences aux nouvelles exigences du marché du travail. Selon une récente étude, les entreprises recherchent de plus en plus des employés capables de s’adapter aux changements et d’apprendre de nouvelles compétences. Le développement des compétences numériques est particulièrement important, car de nombreux métiers nécessitent aujourd’hui une maîtrise des outils informatiques et des nouvelles technologies. Ainsi, se former tout au long de sa carrière est devenu une nécessité pour rester compétitif sur le marché du travail.*  
 
 1️⃣ Quel est le sujet principal de ce texte ?  
 A) L’importance de la formation continue  
@@ -15,9 +13,7 @@ C) Le manque de compétences des employés
 D) La fin de certains métiers  
 
 2️⃣ Pourquoi est-il important d’acquérir des compétences numériques aujourd’hui ?  
-
 ---
-
 ### **📌 Partie 2 : Grammaire et vocabulaire**  
 Complète les phrases avec la bonne option :  
 
@@ -35,20 +31,15 @@ D) lequel
 
 5️⃣ Complète avec la bonne préposition :  
 **Il s’intéresse beaucoup ___ la culture française.**  
-
 ---
-
 ### **📌 Partie 3 : Expression écrite**  
 Écris un petit texte (4-5 phrases) en répondant à la question suivante :  
 👉 **Quelles sont les compétences les plus importantes pour réussir dans ton domaine professionnel ?**  
-
 ---
-
 Dès que tu auras répondu, je te donnerai un retour détaillé avec des conseils pour progresser ! 😊
 Très bon travail ! Voici une correction détaillée avec des explications et des conseils pour améliorer ton français. 😊
-
 ---
-
+## Test 1 - Corrigées
 ### **📌 Partie 1 : Compréhension écrite**
 ✅ **1. Réponse correcte : A. L’importance de la formation continue.**  
 👍 Bien joué !

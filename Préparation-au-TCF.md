@@ -27,10 +27,11 @@ D) avais eu
 A) qui  
 B) que  
 C) dont  
-D) lequel  
+D) lequel
 
 5️⃣ Complète avec la bonne préposition :  
 **Il s’intéresse beaucoup ___ la culture française.**  
+
 ---
 ### **📌 Partie 3 : Expression écrite**
 

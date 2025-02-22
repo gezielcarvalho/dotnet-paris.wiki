@@ -1,8 +1,8 @@
-## Test 1 - Questions
-### **Instructions :**  
+# Test 1 - Questions
+## **Instructions :**  
 Réponds directement ici en écrivant tes réponses. Je corrigerai et te donnerai un retour détaillé.  
 
-### **📌 Partie 1 : Compréhension écrite**  
+## **📌 Partie 1 : Compréhension écrite**  
 Lis ce texte et réponds aux questions :  
 *Dans un monde où la technologie évolue rapidement, il est essentiel d’adapter nos compétences aux nouvelles exigences du marché du travail. Selon une récente étude, les entreprises recherchent de plus en plus des employés capables de s’adapter aux changements et d’apprendre de nouvelles compétences. Le développement des compétences numériques est particulièrement important, car de nombreux métiers nécessitent aujourd’hui une maîtrise des outils informatiques et des nouvelles technologies. Ainsi, se former tout au long de sa carrière est devenu une nécessité pour rester compétitif sur le marché du travail.*  
 
